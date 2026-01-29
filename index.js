@@ -15,7 +15,7 @@ const PORT = 8001;
 let staticRoute=require('./routes/staticRouter');
 const { checkAuth,restrictTo } = require("./middlewares/authMiddleware");
 
-connectToMongoDB('mongodb://localhost:27017/short-url').then(() => console.log(`Mongodb connected successfully.`)).catch((err) => console.log(`mongodb connection error : `, err))
+connectToMongoDB('mongodb://localhost:27017/shorturl-projectt').then(() => console.log(`Mongodb connected successfully.`)).catch((err) => console.log(`mongodb connection error : `, err))
 
 // in which form we pass the data (here in the json form we pass the data)
 app.use(express.json())

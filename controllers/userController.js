@@ -1,7 +1,6 @@
 //controllers folder - userController.js file
 
 const User = require("../models/userModel");
-const {v4 :uuidv4} =require('uuid')
 const {setUser,getUser}=require('../service/auth')
 async function handleUserSignUp(req,res)
 {
